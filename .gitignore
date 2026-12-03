@@ -14,5 +14,5 @@ DerivedData/
 *.p8
 /.agent/*
 !/.agent/instructions/
-!/.agent/agents.json
+!/.agent/agents.yaml
 !/.agent/agents.resolved
